@@ -1,0 +1,113 @@
+{
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "健康医疗系统"
+			}
+		},
+		{
+			"path": "pages/notice/list",
+			"style": {
+				"navigationBarTitleText": "系统公告"
+			}
+		},
+		{
+			"path": "pages/notice/detail",
+			"style": {
+				"navigationBarTitleText": "公告详情"
+			}
+		},
+		{
+			"path": "pages/auth/login",
+			"style": {
+				"navigationBarTitleText": "登录与注册"
+			}
+		},
+		{
+			"path": "pages/health/data",
+			"style": {
+				"navigationBarTitleText": "健康数据管理"
+			}
+		},
+		{
+			"path": "pages/assessment/index",
+			"style": {
+				"navigationBarTitleText": "健康评估"
+			}
+		},
+		{
+			"path": "pages/recommendation/index",
+			"style": {
+				"navigationBarTitleText": "个性化建议"
+			}
+		},
+		{
+			"path": "pages/recommendation/detail",
+			"style": {
+				"navigationBarTitleText": "建议详情"
+			}
+		},
+		{
+			"path": "pages/exercise/index",
+			"style": {
+				"navigationBarTitleText": "运动管理"
+			}
+		},
+		{
+			"path": "pages/diet/index",
+			"style": {
+				"navigationBarTitleText": "饮食管理"
+			}
+		},
+		{
+			"path": "pages/consult/index",
+			"style": {
+				"navigationBarTitleText": "健康咨询"
+			}
+		},
+		{
+			"path": "pages/consult/knowledge-detail",
+			"style": {
+				"navigationBarTitleText": "知识详情"
+			}
+		},
+		{
+			"path": "pages/user/profile",
+			"style": {
+				"navigationBarTitleText": "个人信息管理"
+			}
+		}
+	],
+	"tabBar": {
+		"color": "#666666",
+		"selectedColor": "#2f9bff",
+		"backgroundColor": "#ffffff",
+		"borderStyle": "black",
+		"list": [
+			{
+				"pagePath": "pages/index/index",
+				"text": "首页"
+			},
+			{
+				"pagePath": "pages/health/data",
+				"text": "健康数据"
+			},
+			{
+				"pagePath": "pages/assessment/index",
+				"text": "健康评估"
+			},
+			{
+				"pagePath": "pages/user/profile",
+				"text": "我的"
+			}
+		]
+	},
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "健康医疗系统",
+		"navigationBarBackgroundColor": "#f7f8fa",
+		"backgroundColor": "#f7f8fa"
+	},
+	"uniIdRouter": {}
+}
